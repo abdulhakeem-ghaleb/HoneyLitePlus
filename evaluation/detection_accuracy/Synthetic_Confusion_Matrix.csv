@@ -1,0 +1,9 @@
+system_version,scope,category,inventory,scorable,TP,TN,FP,FN,unknown
+Original HoneyLite,WEB,OVERALL,0,0,0,0,0,0,0
+Original HoneyLite,WEB,SQLI,0,0,0,0,0,0,0
+Original HoneyLite,WEB,XSS,0,0,0,0,0,0,0
+Original HoneyLite,WEB,PATH_TRAVERSAL,0,0,0,0,0,0,0
+HoneyLite+,WEB,OVERALL,300,300,165,70,5,60,0
+HoneyLite+,WEB,SQLI,300,300,60,220,5,15,0
+HoneyLite+,WEB,XSS,300,300,55,225,0,20,0
+HoneyLite+,WEB,PATH_TRAVERSAL,300,300,50,225,0,25,0
