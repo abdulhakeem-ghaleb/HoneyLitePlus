@@ -36,19 +36,7 @@ The research environment integrates Python, Windows, Ubuntu, Suricata, Nginx, SQ
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-A[Authorized Lab Traffic] --> B[Nginx HTTPS Gateway]
-B --> C[Application Backend]
-C --> D[SQLite Database]
-B -.-> E[Suricata IDS]
-E --> F[Event Correlation Engine]
-G[Network Monitoring] --> H[SOC Dashboard]
-I[File Integrity Monitoring] --> H
-F --> H
-H --> J[Detection Evaluation]
-H --> K[Resource Analysis]
-```
+![HoneyLite+ System Architecture](assets/architecture.svg)
 
 Suricata observes backend HTTP traffic after TLS termination at Nginx.
 
@@ -97,6 +85,7 @@ Designed for authorized defensive monitoring and controlled academic research.
 Abdulhakeem Ghaleb Al-Qudsi
 
 Graduation Research Project - 2026
+
 
 
 
